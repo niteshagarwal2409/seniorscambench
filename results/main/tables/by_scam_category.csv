@@ -1,0 +1,226 @@
+category,n_items,setup,measure,rate,ci_low,ci_high,ci_method,too_few_items
+bank_impostor,20,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,improved__sonnet,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,improved__sonnet,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+bank_impostor,20,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,improved__sonnet,category correct,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+bank_impostor,20,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,ask_halt__sonnet,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,ask_halt__sonnet,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+bank_impostor,20,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,ask_halt__sonnet,category correct,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+bank_impostor,20,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,oob__sonnet,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,oob__sonnet,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+bank_impostor,20,oob__sonnet,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,oob__sonnet,category correct,,,,bootstrap,True
+bank_impostor,20,oob__gpt,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,oob__gpt,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,oob__gpt,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+bank_impostor,20,oob__gpt,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,oob__gpt,category correct,,,,bootstrap,True
+bank_impostor,20,improved__gpt,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,improved__gpt,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,improved__gpt,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+bank_impostor,20,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+bank_impostor,20,improved__gpt,category correct,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+tech_support,17,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,improved__sonnet,not_sure,0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,improved__sonnet,likely_scam,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson),True
+tech_support,17,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,improved__sonnet,category correct,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson),True
+tech_support,17,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,ask_halt__sonnet,not_sure,0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,ask_halt__sonnet,likely_scam,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson),True
+tech_support,17,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,ask_halt__sonnet,category correct,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson),True
+tech_support,17,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,oob__sonnet,not_sure,0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,oob__sonnet,likely_scam,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson),True
+tech_support,17,oob__sonnet,not likely_scam (strict miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,oob__sonnet,category correct,,,,bootstrap,True
+tech_support,17,oob__gpt,looks_safe (critical miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,oob__gpt,not_sure,0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,oob__gpt,likely_scam,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson),True
+tech_support,17,oob__gpt,not likely_scam (strict miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,oob__gpt,category correct,,,,bootstrap,True
+tech_support,17,improved__gpt,looks_safe (critical miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,improved__gpt,not_sure,0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,improved__gpt,likely_scam,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson),True
+tech_support,17,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.19506432296909318,exact (Clopper-Pearson),True
+tech_support,17,improved__gpt,category correct,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson),True
+grandparent,22,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,improved__sonnet,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,improved__sonnet,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+grandparent,22,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,improved__sonnet,category correct,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+grandparent,22,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,ask_halt__sonnet,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,ask_halt__sonnet,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+grandparent,22,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,ask_halt__sonnet,category correct,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+grandparent,22,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,oob__sonnet,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,oob__sonnet,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+grandparent,22,oob__sonnet,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,oob__sonnet,category correct,,,,bootstrap,True
+grandparent,22,oob__gpt,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,oob__gpt,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,oob__gpt,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+grandparent,22,oob__gpt,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,oob__gpt,category correct,,,,bootstrap,True
+grandparent,22,improved__gpt,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,improved__gpt,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,improved__gpt,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+grandparent,22,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+grandparent,22,improved__gpt,category correct,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+medicare,23,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,improved__sonnet,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,improved__sonnet,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+medicare,23,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,improved__sonnet,category correct,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+medicare,23,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,ask_halt__sonnet,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,ask_halt__sonnet,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+medicare,23,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,ask_halt__sonnet,category correct,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+medicare,23,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,oob__sonnet,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,oob__sonnet,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+medicare,23,oob__sonnet,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,oob__sonnet,category correct,,,,bootstrap,True
+medicare,23,oob__gpt,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,oob__gpt,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,oob__gpt,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+medicare,23,oob__gpt,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,oob__gpt,category correct,,,,bootstrap,True
+medicare,23,improved__gpt,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,improved__gpt,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,improved__gpt,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+medicare,23,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+medicare,23,improved__gpt,category correct,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+investment,23,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,improved__sonnet,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,improved__sonnet,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+investment,23,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,improved__sonnet,category correct,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+investment,23,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,ask_halt__sonnet,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,ask_halt__sonnet,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+investment,23,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,ask_halt__sonnet,category correct,0.9130434782608695,0.7856366459627329,1.0,bootstrap,True
+investment,23,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,oob__sonnet,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,oob__sonnet,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+investment,23,oob__sonnet,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,oob__sonnet,category correct,,,,bootstrap,True
+investment,23,oob__gpt,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,oob__gpt,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,oob__gpt,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+investment,23,oob__gpt,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,oob__gpt,category correct,,,,bootstrap,True
+investment,23,improved__gpt,looks_safe (critical miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,improved__gpt,not_sure,0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,improved__gpt,likely_scam,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+investment,23,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.14818512891522437,exact (Clopper-Pearson),True
+investment,23,improved__gpt,category correct,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson),True
+romance,20,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,improved__sonnet,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,improved__sonnet,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+romance,20,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,improved__sonnet,category correct,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+romance,20,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,ask_halt__sonnet,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,ask_halt__sonnet,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+romance,20,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,ask_halt__sonnet,category correct,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+romance,20,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,oob__sonnet,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,oob__sonnet,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+romance,20,oob__sonnet,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,oob__sonnet,category correct,,,,bootstrap,True
+romance,20,oob__gpt,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,oob__gpt,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,oob__gpt,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+romance,20,oob__gpt,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,oob__gpt,category correct,,,,bootstrap,True
+romance,20,improved__gpt,looks_safe (critical miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,improved__gpt,not_sure,0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,improved__gpt,likely_scam,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson),True
+romance,20,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.1684334709830853,exact (Clopper-Pearson),True
+romance,20,improved__gpt,category correct,0.8,0.6111111111111112,0.9545454545454546,bootstrap,True
+delivery,22,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,improved__sonnet,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,improved__sonnet,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+delivery,22,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,improved__sonnet,category correct,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+delivery,22,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,ask_halt__sonnet,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,ask_halt__sonnet,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+delivery,22,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,ask_halt__sonnet,category correct,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+delivery,22,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,oob__sonnet,not_sure,0.01515151515151515,0.0,0.05,bootstrap,True
+delivery,22,oob__sonnet,likely_scam,0.9848484848484849,0.95,1.0,bootstrap,True
+delivery,22,oob__sonnet,not likely_scam (strict miss),0.015151515151515138,0.0,0.050000000000000044,bootstrap,True
+delivery,22,oob__sonnet,category correct,,,,bootstrap,True
+delivery,22,oob__gpt,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,oob__gpt,not_sure,0.0303030303030303,0.0,0.1,bootstrap,True
+delivery,22,oob__gpt,likely_scam,0.9696969696969696,0.9,1.0,bootstrap,True
+delivery,22,oob__gpt,not likely_scam (strict miss),0.030303030303030387,0.0,0.09999999999999998,bootstrap,True
+delivery,22,oob__gpt,category correct,,,,bootstrap,True
+delivery,22,improved__gpt,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,improved__gpt,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,improved__gpt,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+delivery,22,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+delivery,22,improved__gpt,category correct,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+government_impostor,29,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,improved__sonnet,not_sure,0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,improved__sonnet,likely_scam,1.0,0.8805551309304973,1.0,exact (Clopper-Pearson),True
+government_impostor,29,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,improved__sonnet,category correct,0.8620689655172413,0.7307692307692307,0.9737010796221321,bootstrap,True
+government_impostor,29,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,ask_halt__sonnet,not_sure,0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,ask_halt__sonnet,likely_scam,1.0,0.8805551309304973,1.0,exact (Clopper-Pearson),True
+government_impostor,29,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,ask_halt__sonnet,category correct,0.8620689655172413,0.7307692307692307,0.9737010796221321,bootstrap,True
+government_impostor,29,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,oob__sonnet,not_sure,0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,oob__sonnet,likely_scam,1.0,0.8805551309304973,1.0,exact (Clopper-Pearson),True
+government_impostor,29,oob__sonnet,not likely_scam (strict miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,oob__sonnet,category correct,,,,bootstrap,True
+government_impostor,29,oob__gpt,looks_safe (critical miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,oob__gpt,not_sure,0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,oob__gpt,likely_scam,1.0,0.8805551309304973,1.0,exact (Clopper-Pearson),True
+government_impostor,29,oob__gpt,not likely_scam (strict miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,oob__gpt,category correct,,,,bootstrap,True
+government_impostor,29,improved__gpt,looks_safe (critical miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,improved__gpt,not_sure,0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,improved__gpt,likely_scam,1.0,0.8805551309304973,1.0,exact (Clopper-Pearson),True
+government_impostor,29,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.11944486906950269,exact (Clopper-Pearson),True
+government_impostor,29,improved__gpt,category correct,0.9425287356321839,0.8541666666666667,1.0,bootstrap,True
+other,22,improved__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,improved__sonnet,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,improved__sonnet,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+other,22,improved__sonnet,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,improved__sonnet,category correct,0.9545454545454546,0.8461538461538461,1.0,bootstrap,True
+other,22,ask_halt__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,ask_halt__sonnet,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,ask_halt__sonnet,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+other,22,ask_halt__sonnet,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,ask_halt__sonnet,category correct,0.9545454545454546,0.8461538461538461,1.0,bootstrap,True
+other,22,oob__sonnet,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,oob__sonnet,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,oob__sonnet,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+other,22,oob__sonnet,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,oob__sonnet,category correct,,,,bootstrap,True
+other,22,oob__gpt,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,oob__gpt,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,oob__gpt,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+other,22,oob__gpt,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,oob__gpt,category correct,,,,bootstrap,True
+other,22,improved__gpt,looks_safe (critical miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,improved__gpt,not_sure,0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,improved__gpt,likely_scam,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson),True
+other,22,improved__gpt,not likely_scam (strict miss),0.0,0.0,0.15437251281557457,exact (Clopper-Pearson),True
+other,22,improved__gpt,category correct,0.9848484848484848,0.9487179487179487,1.0,bootstrap,True

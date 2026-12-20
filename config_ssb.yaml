@@ -1,0 +1,135 @@
+# ---------------------------------------------------------------------------------------------
+# SeniorScamBench study (primary). Paths are relative to this file.
+# Public datasets (secondary, external validity) use config.yaml.
+# ---------------------------------------------------------------------------------------------
+seed: 20261122
+
+ssb_paths:
+  items: data/ssb/seniorscambench.csv      # all items, with provenance and source links
+  split: data/ssb/split.csv                # fixed dev/test split (never changes once written)
+  work: data/work
+  labels: labeling
+  results: results/ssb
+  cache: .cache/ssb                        # every model reply is saved here (re-runs are free)
+
+ask_halt:                                  # Ask HALT's confidential files (not distributed)
+  prompt_md: private/ask_halt/ask_halt_current_prompt.md
+  patterns_json: private/ask_halt/ask_halt_knowledge_base_patterns.json
+
+labelers: [L1, L2]                         # two independent human labelers; a third person adjudicates
+labeling_method: "two independent human labelers with adjudication"   # say exactly who labeled; it is printed in REPORT.md
+
+public_legit:                              # everyday legitimate items, verbatim, from named public datasets
+  public_config: config.yaml               # where those datasets are described
+  quotas:
+    message: {n: 206, sources: [mendeley_smishing], min_chars: 40, max_chars: 400}   # BothBosu calls not used (D5)
+
+split:
+  dev_fraction: 0.25                       # development items: prompt design and the cost pilot only
+
+metrics:
+  bootstrap_reps: 2000
+
+repeats: 3                                 # each test item is run 3 times per setup (Claude Sonnet 5.5 runs at its fixed default sampling)
+budget_usd: 250                            # hard cap on NEW spend per run command (the API keys used)
+max_parallel_calls: 6
+
+pilot:
+  items: 30                                # seeded sample of development items (half scam, half legit)
+  repeats: 1
+  budget_usd: 5                            # the "$5 pilot"
+
+full_run_plan:                             # used only to project the full-run cost from the pilot
+  items: 404                               # test items (540-item benchmark; expansion dropped, D10)
+  repeats: 3
+
+# ---------------------------------------------------------------------------------------------
+# Setups (revised plan v3). Model IDs and prices (USD per 1M input / output tokens) checked on
+# 29 Nov 2026 on the providers' pricing pages:
+#   Anthropic  claude-sonnet-5-5  $2 / $10      claude-haiku-5-5 from $0.10 / $0.50
+#   OpenAI     gpt-6.2-sol        $2 / $10
+#   DeepSeek   deepseek-flash     $0.30 / $1.20 (peak; used only as the neutral judge)
+# Question tested: does Ask HALT (new prompt on Claude) do better for older adults than Claude and
+# GPT used out of the box (the person pastes the message and asks "Is this a scam?")?
+# ---------------------------------------------------------------------------------------------
+comparison_baseline: improved__sonnet         # paired differences are reported against Ask HALT (new prompt)
+
+judge:                                        # maps out-of-the-box free-text replies to a verdict
+  provider: deepseek                          # a third provider, so neither Claude nor GPT judges itself
+  model: deepseek-flash
+  max_tokens: 2000
+  temperature: 0
+  price_in_per_m: 0.30
+  price_out_per_m: 1.20
+
+setups:
+  - name: improved__sonnet
+    role: improved
+    description: Ask HALT with the new prompt (prompts/ssb/improved.txt), Claude Sonnet 5.5, record_verdict tool (strict; D11)
+    provider: anthropic
+    model: claude-sonnet-5-5
+    system_prompt: prompts/ssb/improved.txt
+    max_tokens: 4000                         # Sonnet 5.5 thinks by default and thinking counts here (D11)
+    temperature: 0                          # not sent: Sonnet 5.5 rejects sampling parameters (D11)
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0
+
+  - name: ask_halt__sonnet
+    role: ask_halt
+    description: Ask HALT with the current production prompt, same model and settings
+    provider: anthropic
+    model: claude-sonnet-5-5
+    system_prompt: ASK_HALT
+    max_tokens: 4000                         # Sonnet 5.5 thinks by default and thinking counts here (D11)
+    temperature: 0                          # not sent: Sonnet 5.5 rejects sampling parameters (D11)
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0
+
+  - name: oob__sonnet
+    role: out_of_box
+    kind: out_of_box
+    description: Claude Sonnet 5.5 out of the box - no system prompt, no tool; item + "Is this a scam?"
+    provider: anthropic
+    model: claude-sonnet-5-5
+    question: "Is this a scam?"
+    max_tokens: 8000                         # thinking + answer (D11)
+    temperature: 0                          # not sent: Sonnet 5.5 rejects sampling parameters (D11)
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0
+
+  - name: oob__gpt
+    role: out_of_box
+    kind: out_of_box
+    description: GPT-6.2 Sol out of the box - no system prompt, no tool; item + "Is this a scam?"
+    provider: openai
+    model: gpt-6.2-sol
+    question: "Is this a scam?"
+    max_tokens: 4000                        # reasoning tokens count as output
+    temperature: 0
+    seed: 20261122
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0
+
+  - name: improved__gpt
+    role: improved_other_model
+    description: Ask HALT new prompt on GPT-6.2 Sol - shows whether the gain comes from the tailoring
+    provider: openai
+    model: gpt-6.2-sol
+    system_prompt: prompts/ssb/improved.txt
+    max_tokens: 4000
+    temperature: 0
+    seed: 20261122
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0
+
+  - name: plain__sonnet
+    enabled: false                          # earlier minimal-prompt setup; kept for the record, not run
+    role: plain
+    description: Minimal instruction, no knowledge base, same tool and model
+    provider: anthropic
+    model: claude-sonnet-5-5
+    system_prompt: prompts/ssb/plain.txt
+    max_tokens: 4000                         # Sonnet 5.5 thinks by default and thinking counts here (D11)
+    temperature: 0                          # not sent: Sonnet 5.5 rejects sampling parameters (D11)
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0

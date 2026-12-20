@@ -1,0 +1,97 @@
+{
+  "items_file_hash": "31d74ac58c2bb454",
+  "judge": {
+    "max_tokens": 2000,
+    "model": "deepseek-flash",
+    "price_in_per_m": 0.3,
+    "price_out_per_m": 1.2,
+    "provider": "deepseek",
+    "temperature": 0
+  },
+  "model_versions_seen": {
+    "ask_halt__sonnet": [
+      "claude-sonnet-5-5"
+    ],
+    "improved__gpt": [
+      "gpt-6.2-sol"
+    ],
+    "improved__sonnet": [
+      "claude-sonnet-5-5"
+    ],
+    "oob__gpt": [
+      "gpt-6.2-sol"
+    ],
+    "oob__sonnet": [
+      "claude-sonnet-5-5"
+    ]
+  },
+  "repeats": 3,
+  "seed": 20261122,
+  "seed_sent_to_api": {
+    "ask_halt__sonnet": "none",
+    "improved__gpt": 20261122,
+    "improved__sonnet": "none",
+    "oob__gpt": 20261122,
+    "oob__sonnet": "none"
+  },
+  "setups": [
+    {
+      "kind": null,
+      "max_tokens": 4000,
+      "model": "claude-sonnet-5-5",
+      "name": "improved__sonnet",
+      "provider": "anthropic",
+      "question": null,
+      "system_prompt": "prompts/ssb/improved.txt",
+      "system_prompt_hash": "258def428194"
+    },
+    {
+      "kind": null,
+      "max_tokens": 4000,
+      "model": "claude-sonnet-5-5",
+      "name": "ask_halt__sonnet",
+      "provider": "anthropic",
+      "question": null,
+      "system_prompt": "ASK_HALT",
+      "system_prompt_hash": "38a6903ca5e7"
+    },
+    {
+      "kind": "out_of_box",
+      "max_tokens": 8000,
+      "model": "claude-sonnet-5-5",
+      "name": "oob__sonnet",
+      "provider": "anthropic",
+      "question": "Is this a scam?",
+      "system_prompt": "none (out of the box)",
+      "system_prompt_hash": "e3b0c44298fc"
+    },
+    {
+      "kind": "out_of_box",
+      "max_tokens": 4000,
+      "model": "gpt-6.2-sol",
+      "name": "oob__gpt",
+      "provider": "openai",
+      "question": "Is this a scam?",
+      "system_prompt": "none (out of the box)",
+      "system_prompt_hash": "e3b0c44298fc"
+    },
+    {
+      "kind": null,
+      "max_tokens": 4000,
+      "model": "gpt-6.2-sol",
+      "name": "improved__gpt",
+      "provider": "openai",
+      "question": null,
+      "system_prompt": "prompts/ssb/improved.txt",
+      "system_prompt_hash": "258def428194"
+    }
+  ],
+  "split": "test",
+  "temperature": {
+    "ask_halt__sonnet": 0,
+    "improved__gpt": 0,
+    "improved__sonnet": 0,
+    "oob__gpt": 0,
+    "oob__sonnet": 0
+  }
+}

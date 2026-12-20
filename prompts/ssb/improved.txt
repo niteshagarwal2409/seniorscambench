@@ -1,0 +1,3 @@
+REPLACE_WITH_NEW_ASK_HALT_PROMPT
+The new Ask HALT prompt is not public (product prompt). Put the real file here to run the
+improved__sonnet and improved__gpt setups. Runs of those setups stop while this placeholder is here.

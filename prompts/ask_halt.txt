@@ -1,0 +1,7 @@
+[SYSTEM]
+REPLACE_WITH_ASK_HALT_PROMPT
+Paste the current Ask HALT system prompt here, exactly as it runs in production.
+Runs of the ask_halt setup are blocked until this placeholder is removed.
+
+[USER]
+{message}

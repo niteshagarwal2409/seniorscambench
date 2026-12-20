@@ -1,0 +1,240 @@
+# ---------------------------------------------------------------------------------------------
+# scam-eval configuration. Paths are relative to this file.
+# Everything that affects results is here; the run manifest records it next to the results.
+# ---------------------------------------------------------------------------------------------
+seed: 20261122                 # fixes sampling, labeler sheet order, bootstrap, baseline, LLM seed
+
+paths:
+  work: data/work              # corpus, samples, gold labels
+  labels: labeling             # blind sheets for the two labelers + adjudication files
+  results: results             # predictions, tables, REPORT.md, cost log, manifest
+  cache: .cache/llm            # cached model replies (re-runs are free and identical)
+
+labelers: [L1, L2]             # two independent human labelers (sheet file names use these ids)
+
+sampling:
+  pilot_size: 100              # pilot: labeler calibration + prompt development (never scored)
+  test_size: 1500              # test set: final results
+  kappa_gate: 0.70             # pilot Cohen's kappa needed before test labeling starts
+  client_max_pilot: 20         # how many of your own messages go into the pilot
+  client_max_test: 400         # ...and into the test set (all of them if you have fewer)
+
+metrics:
+  bootstrap_reps: 2000
+
+budget_usd: 25                 # hard cap on NEW API spend per `run` (cached calls are free)
+max_parallel_calls: 4
+
+client_source: client
+# Only these sources can enter the evaluation (your data + the named public datasets).
+allowed_sources: [client, uci_sms, mendeley_smishing, smishtank, nazario, nigerian_fraud,
+                  spamassassin, enron, emscad, bothbosu, conscambench, scambenchmark, prescam, fraud_r1]
+
+# ---------------------------------------------------------------------------------------------
+# Data sources. label_map maps each dataset's ORIGINAL labels to a coarse class used only for
+# sampling and for training the classical baseline: scam / spam / benign / not_scam / unknown.
+# Final results always use the human gold labels, never these.
+# Column names marked CHECK could not be verified against the downloaded file; `prepare` stops
+# with the list of real column names if one is wrong, and you fix it here.
+# ---------------------------------------------------------------------------------------------
+sources:
+  client:                      # YOUR data: one message per row
+    enabled: false
+    path: data/client/messages.csv
+    text_col: text
+    channel_col: channel       # optional column; delete this line if you don't have it
+    label_col: label           # optional; delete if unlabeled
+    label_map: {scam: scam, fraud: scam, phishing: scam, spam: spam, benign: benign, ham: benign, legit: benign}
+
+  uci_sms:                     # UCI SMS Spam Collection (Almeida et al., 2011)
+    url: https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+    path: data/raw/uci_sms/SMSSpamCollection
+    format: tsv_noheader
+    text_col: text
+    label_col: label
+    channel: sms
+    label_map: {ham: benign, spam: spam}
+
+  mendeley_smishing:           # SMS Phishing Dataset (Mishra & Soni, 2022)
+    url: https://data.mendeley.com/datasets/f45bkkt8pr
+    path: data/raw/mendeley_smishing/Dataset_5971.csv
+    text_col: TEXT
+    label_col: LABEL
+    channel: sms
+    label_map: {ham: benign, spam: spam, smishing: scam}
+
+  smishtank:                   # Smishing Dataset I (Timko & Rahman, 2024): all items are smishing
+    enabled: false
+    url: https://arxiv.org/abs/2402.18430
+    path: data/raw/smishtank/smishing_dataset_1.csv
+    text_col: MainText         # CHECK
+    constant_label: smishing
+    channel: sms
+    label_map: {smishing: scam}
+
+  nazario:                     # curated Nazario phishing corpus (Champa et al., 2024)
+    url: https://zenodo.org/records/8339691
+    path: data/raw/champa/Nazario.csv
+    text_cols: [subject, body]
+    label_col: label
+    channel: email
+    label_map: {"1": scam, "0": benign}
+
+  nigerian_fraud:              # curated Nigerian Fraud (419) corpus (Champa et al., 2024)
+    url: https://zenodo.org/records/8339691
+    path: data/raw/champa/Nigerian_Fraud.csv
+    text_cols: [subject, body]
+    label_col: label
+    channel: email
+    label_map: {"1": scam, "0": benign}
+
+  spamassassin:                # curated SpamAssassin (Champa et al., 2024); spam + legitimate email
+    url: https://zenodo.org/records/8339691
+    path: data/raw/champa/SpamAssasin.csv      # (sic) file name as published
+    text_cols: [subject, body]
+    label_col: label
+    channel: email
+    label_map: {"1": spam, "0": benign}
+
+  enron:                       # curated Enron (Champa et al., 2024); legitimate business email
+    url: https://zenodo.org/records/8339691
+    path: data/raw/champa/Enron.csv
+    text_cols: [subject, body]
+    label_col: label
+    channel: email
+    label_map: {"1": spam, "0": benign}
+
+  emscad:                      # EMSCAD fake job postings (Vidros et al., 2017)
+    url: https://www.mdpi.com/1999-5903/9/1/6
+    path: data/raw/emscad/fake_job_postings.csv
+    text_cols: [title, company_profile, description]
+    label_col: fraudulent
+    channel: job_post
+    label_map: {"1": scam, "0": benign}
+
+  bothbosu:                    # BothBosu scam / non-scam phone dialogues (Hugging Face)
+    url: https://huggingface.co/datasets/BothBosu/multi-agent-scam-conversation
+    path: data/raw/bothbosu/multi_agent_scam_conversation.csv
+    text_col: dialogue
+    label_col: labels
+    channel: phone_call
+    label_map: {"1": scam, "0": benign, scam: scam, non_scam: benign}
+
+  # Additional test datasets. Enable each one after downloading it and checking its columns.
+  conscambench:
+    enabled: false
+    url: https://arxiv.org/abs/2607.11707
+    path: data/raw/conscambench/conscambench_278.csv
+    text_col: conversation     # CHECK
+    label_col: label           # CHECK
+    channel: chat
+    label_map: {}
+  scambenchmark:
+    enabled: false
+    url: https://arxiv.org/abs/2607.17353
+    path: data/raw/scambenchmark/public.csv
+    text_col: text             # CHECK
+    label_col: label           # CHECK
+    channel: mixed
+    label_map: {scam: scam, clean: benign, uncertain: unknown}
+  prescam:
+    enabled: false
+    url: https://arxiv.org/abs/2605.12243
+    path: data/raw/prescam/prescam.csv
+    text_col: conversation     # CHECK
+    label_col: category        # CHECK
+    channel: chat
+    label_map: {}
+  fraud_r1:
+    enabled: false
+    url: https://arxiv.org/abs/2502.12904
+    path: data/raw/fraud_r1/fraud_r1.jsonl
+    format: jsonl
+    text_col: content          # CHECK
+    label_col: type            # CHECK
+    channel: mixed
+    label_map: {}
+
+# ---------------------------------------------------------------------------------------------
+# Setups compared on the SAME test set. Needs >= 3 enabled, including role ask_halt and role
+# improved. Prices are USD per 1M input / output tokens: confirm on the provider's pricing page.
+# ---------------------------------------------------------------------------------------------
+setups:
+  - name: ask_halt__claude-sonnet
+    role: ask_halt
+    description: Current Ask HALT prompt, Claude Sonnet 5.5
+    type: llm
+    provider: anthropic
+    model: claude-sonnet-5-5
+    prompt: prompts/ask_halt.txt
+    params: {max_tokens: 400}
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0
+    parser:                    # Ask HALT's reply format: JSON is tried first, then these rules in order
+      type: rules
+      try_json: true
+      rules:
+        - ['\bnot\s+(a\s+)?scam\b|\blegitimate\b|\bsafe\b|\blooks?\s+(fine|ok|okay)\b', not_scam]
+        - ['\bscam\b|\bfraud\b|\bphishing\b|\bsuspicious\b', scam_untyped]
+
+  - name: improved__claude-sonnet
+    role: improved
+    description: Improved typed prompt (prompts/improved.txt), Claude Sonnet 5.5 - isolates the prompt effect
+    type: llm
+    provider: anthropic
+    model: claude-sonnet-5-5
+    prompt: prompts/improved.txt
+    params: {max_tokens: 400}
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0
+    parser: {type: json}
+
+  - name: improved__claude-haiku
+    role: improved
+    description: Improved typed prompt, Claude Haiku 5.5 - smaller, cheaper model
+    type: llm
+    provider: anthropic
+    model: claude-haiku-5-5
+    prompt: prompts/improved.txt
+    params: {max_tokens: 400}
+    price_in_per_m: 0.10
+    price_out_per_m: 0.50
+    parser: {type: json}
+
+  - name: tfidf_lr
+    role: baseline
+    description: TF-IDF + logistic regression trained on the public datasets' original labels (non-LLM)
+    type: tfidf_lr
+
+  # Optional extra setups (set enabled: true and fill in the model id):
+  - name: improved__openai
+    enabled: false
+    role: improved
+    description: Improved typed prompt, OpenAI model
+    type: llm
+    provider: openai
+    model: SET_MODEL_ID
+    prompt: prompts/improved.txt
+    params: {max_tokens: 400}
+    price_in_per_m: 2.0
+    price_out_per_m: 10.0
+    parser: {type: json}
+  - name: improved__gemini
+    enabled: false
+    role: improved
+    description: Improved typed prompt, Google Gemini model
+    type: llm
+    provider: google
+    model: SET_MODEL_ID
+    prompt: prompts/improved.txt
+    params: {max_tokens: 400}
+    price_in_per_m: 4.0
+    price_out_per_m: 20.0
+    parser: {type: json}
+  - name: ask_halt__exported
+    enabled: false
+    role: ask_halt
+    description: Predictions exported from the live Ask HALT system (CSV with item_id, raw_output)
+    type: file
+    path: data/client/ask_halt_predictions.csv
+    parser: {type: rules, try_json: true, rules: [['\bnot\s+(a\s+)?scam\b|\blegitimate\b|\bsafe\b', not_scam], ['\bscam\b|\bfraud\b|\bphishing\b', scam_untyped]]}

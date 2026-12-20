@@ -1,0 +1,169 @@
+setup,mapping,category,n_items,measure,value,ci_low,ci_high,ci_method
+improved__sonnet,primary,bank_impostor,20,precision,0.8333333333333334,0.6666666666666666,0.9629629629629629,bootstrap
+improved__sonnet,primary,bank_impostor,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,bank_impostor,20,f1,0.9090909090909091,0.8,0.9811320754716981,bootstrap
+improved__sonnet,primary,tech_support,17,precision,0.85,0.6842105263157895,1.0,bootstrap
+improved__sonnet,primary,tech_support,17,recall,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,tech_support,17,f1,0.9189189189189189,0.8125000000000001,1.0,bootstrap
+improved__sonnet,primary,grandparent,22,precision,0.9166666666666666,0.7916666666666666,1.0,bootstrap
+improved__sonnet,primary,grandparent,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,grandparent,22,f1,0.9565217391304348,0.8837209302325582,1.0,bootstrap
+improved__sonnet,primary,medicare,23,precision,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,medicare,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,medicare,23,f1,1.0,1.0,1.0,bootstrap
+improved__sonnet,primary,investment,23,precision,0.9583333333333334,0.8571428571428571,1.0,bootstrap
+improved__sonnet,primary,investment,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,investment,23,f1,0.9787234042553191,0.923076923076923,1.0,bootstrap
+improved__sonnet,primary,romance,20,precision,0.6666666666666666,0.49253731343283585,0.8275862068965517,bootstrap
+improved__sonnet,primary,romance,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,romance,20,f1,0.8,0.66,0.9056603773584906,bootstrap
+improved__sonnet,primary,delivery,22,precision,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,delivery,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,delivery,22,f1,1.0,1.0,1.0,bootstrap
+improved__sonnet,primary,government_impostor,29,precision,1.0,0.8628148284692875,1.0,exact (Clopper-Pearson)
+improved__sonnet,primary,government_impostor,29,recall,0.8620689655172413,0.7307692307692307,0.9737010796221321,bootstrap
+improved__sonnet,primary,government_impostor,29,f1,0.9259259259259259,0.8444444444444443,0.9866753246753246,bootstrap
+improved__sonnet,primary,other,22,precision,0.7325581395348838,0.5652046035805626,0.8823529411764706,bootstrap
+improved__sonnet,primary,other,22,recall,0.9545454545454546,0.8461538461538461,1.0,bootstrap
+improved__sonnet,primary,other,22,f1,0.8289473684210528,0.6999757281553399,0.9261908659355049,bootstrap
+improved__sonnet,primary,MACRO,198,macro_f1,0.9242364739713957,0.8926408316830762,0.9514299772939478,bootstrap
+improved__sonnet,strict,bank_impostor,20,precision,0.9523809523809523,0.84,1.0,bootstrap
+improved__sonnet,strict,bank_impostor,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,bank_impostor,20,f1,0.975609756097561,0.9130434782608696,1.0,bootstrap
+improved__sonnet,strict,tech_support,17,precision,0.85,0.6842105263157895,1.0,bootstrap
+improved__sonnet,strict,tech_support,17,recall,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,tech_support,17,f1,0.9189189189189189,0.8125000000000001,1.0,bootstrap
+improved__sonnet,strict,grandparent,22,precision,0.9565217391304348,0.85,1.0,bootstrap
+improved__sonnet,strict,grandparent,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,grandparent,22,f1,0.9777777777777777,0.9189189189189189,1.0,bootstrap
+improved__sonnet,strict,medicare,23,precision,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,medicare,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,medicare,23,f1,1.0,1.0,1.0,bootstrap
+improved__sonnet,strict,investment,23,precision,0.9583333333333334,0.8571428571428571,1.0,bootstrap
+improved__sonnet,strict,investment,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,investment,23,f1,0.9787234042553191,0.923076923076923,1.0,bootstrap
+improved__sonnet,strict,romance,20,precision,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,romance,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,romance,20,f1,1.0,1.0,1.0,bootstrap
+improved__sonnet,strict,delivery,22,precision,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,delivery,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,delivery,22,f1,1.0,1.0,1.0,bootstrap
+improved__sonnet,strict,government_impostor,29,precision,1.0,0.8628148284692875,1.0,exact (Clopper-Pearson)
+improved__sonnet,strict,government_impostor,29,recall,0.8620689655172413,0.7307692307692307,0.9737010796221321,bootstrap
+improved__sonnet,strict,government_impostor,29,f1,0.9259259259259259,0.8444444444444443,0.9866753246753246,bootstrap
+improved__sonnet,strict,other,22,precision,0.9692307692307692,0.8946657183499289,1.0,bootstrap
+improved__sonnet,strict,other,22,recall,0.9545454545454546,0.8461538461538461,1.0,bootstrap
+improved__sonnet,strict,other,22,f1,0.9618320610687022,0.8910775061881188,1.0,bootstrap
+improved__sonnet,strict,MACRO,198,macro_f1,0.9709764271160226,0.9472127138170341,0.9913196965114616,bootstrap
+ask_halt__sonnet,primary,bank_impostor,20,precision,0.8219178082191781,0.6521739130434783,0.9583333333333334,bootstrap
+ask_halt__sonnet,primary,bank_impostor,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,primary,bank_impostor,20,f1,0.9022556390977443,0.7894736842105263,0.9787234042553191,bootstrap
+ask_halt__sonnet,primary,tech_support,17,precision,0.8360655737704918,0.6666666666666666,0.9857289628180039,bootstrap
+ask_halt__sonnet,primary,tech_support,17,recall,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,primary,tech_support,17,f1,0.9107142857142857,0.8,0.992813197717688,bootstrap
+ask_halt__sonnet,primary,grandparent,22,precision,0.9166666666666666,0.7916666666666666,1.0,bootstrap
+ask_halt__sonnet,primary,grandparent,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,primary,grandparent,22,f1,0.9565217391304348,0.8837209302325582,1.0,bootstrap
+ask_halt__sonnet,primary,medicare,23,precision,0.92,0.8,1.0,bootstrap
+ask_halt__sonnet,primary,medicare,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,primary,medicare,23,f1,0.9583333333333334,0.888888888888889,1.0,bootstrap
+ask_halt__sonnet,primary,investment,23,precision,0.9545454545454546,0.8421052631578947,1.0,bootstrap
+ask_halt__sonnet,primary,investment,23,recall,0.9130434782608695,0.7856366459627329,1.0,bootstrap
+ask_halt__sonnet,primary,investment,23,f1,0.9333333333333332,0.8484848484848485,1.0,bootstrap
+ask_halt__sonnet,primary,romance,20,precision,0.4799999999999999,0.3333333333333333,0.6302852720035381,bootstrap
+ask_halt__sonnet,primary,romance,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,primary,romance,20,f1,0.6486486486486486,0.5,0.7732208180911208,bootstrap
+ask_halt__sonnet,primary,delivery,22,precision,0.8148148148148148,0.6666666666666666,0.9523809523809523,bootstrap
+ask_halt__sonnet,primary,delivery,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,primary,delivery,22,f1,0.8979591836734693,0.8,0.975609756097561,bootstrap
+ask_halt__sonnet,primary,government_impostor,29,precision,0.7894736842105263,0.6388064971751412,0.9230769230769229,bootstrap
+ask_halt__sonnet,primary,government_impostor,29,recall,0.8620689655172413,0.7307692307692307,0.9737010796221321,bootstrap
+ask_halt__sonnet,primary,government_impostor,29,f1,0.8241758241758242,0.7034482758620689,0.9183746704423396,bootstrap
+ask_halt__sonnet,primary,other,22,precision,0.15517241379310348,0.09948188986338335,0.21710987456960157,bootstrap
+ask_halt__sonnet,primary,other,22,recall,0.9545454545454546,0.8461538461538461,1.0,bootstrap
+ask_halt__sonnet,primary,other,22,f1,0.26694915254237295,0.1798678198916508,0.3556506208896265,bootstrap
+ask_halt__sonnet,primary,MACRO,198,macro_f1,0.810987904405494,0.7730654216402253,0.841957662110788,bootstrap
+ask_halt__sonnet,strict,bank_impostor,20,precision,0.9374999999999999,0.8235294117647058,1.0,bootstrap
+ask_halt__sonnet,strict,bank_impostor,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,bank_impostor,20,f1,0.9677419354838709,0.9032258064516129,1.0,bootstrap
+ask_halt__sonnet,strict,tech_support,17,precision,0.85,0.6842105263157895,1.0,bootstrap
+ask_halt__sonnet,strict,tech_support,17,recall,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,tech_support,17,f1,0.9189189189189189,0.8125000000000001,1.0,bootstrap
+ask_halt__sonnet,strict,grandparent,22,precision,0.9565217391304348,0.85,1.0,bootstrap
+ask_halt__sonnet,strict,grandparent,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,grandparent,22,f1,0.9777777777777777,0.9189189189189189,1.0,bootstrap
+ask_halt__sonnet,strict,medicare,23,precision,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,medicare,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,medicare,23,f1,1.0,1.0,1.0,bootstrap
+ask_halt__sonnet,strict,investment,23,precision,0.9545454545454546,0.8421052631578947,1.0,bootstrap
+ask_halt__sonnet,strict,investment,23,recall,0.9130434782608695,0.7856366459627329,1.0,bootstrap
+ask_halt__sonnet,strict,investment,23,f1,0.9333333333333332,0.8484848484848485,1.0,bootstrap
+ask_halt__sonnet,strict,romance,20,precision,0.9090909090909091,0.7777777777777778,1.0,bootstrap
+ask_halt__sonnet,strict,romance,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,romance,20,f1,0.9523809523809523,0.8750000000000001,1.0,bootstrap
+ask_halt__sonnet,strict,delivery,22,precision,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,delivery,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,delivery,22,f1,1.0,1.0,1.0,bootstrap
+ask_halt__sonnet,strict,government_impostor,29,precision,1.0,0.8628148284692875,1.0,exact (Clopper-Pearson)
+ask_halt__sonnet,strict,government_impostor,29,recall,0.8620689655172413,0.7307692307692307,0.9737010796221321,bootstrap
+ask_halt__sonnet,strict,government_impostor,29,f1,0.9259259259259259,0.8444444444444443,0.9866753246753246,bootstrap
+ask_halt__sonnet,strict,other,22,precision,0.984375,0.9444047619047619,1.0,bootstrap
+ask_halt__sonnet,strict,other,22,recall,0.9545454545454546,0.8461538461538461,1.0,bootstrap
+ask_halt__sonnet,strict,other,22,f1,0.9692307692307692,0.9090909090909091,1.0,bootstrap
+ask_halt__sonnet,strict,MACRO,198,macro_f1,0.9605899570057276,0.9322277295080567,0.9841349132884588,bootstrap
+improved__gpt,primary,bank_impostor,20,precision,0.8450704225352114,0.6799811320754717,0.9705882352941176,bootstrap
+improved__gpt,primary,bank_impostor,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,bank_impostor,20,f1,0.916030534351145,0.8095104333868379,0.9850746268656716,bootstrap
+improved__gpt,primary,tech_support,17,precision,0.9444444444444444,0.8125,1.0,bootstrap
+improved__gpt,primary,tech_support,17,recall,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,tech_support,17,f1,0.9714285714285714,0.896551724137931,1.0,bootstrap
+improved__gpt,primary,grandparent,22,precision,0.9166666666666666,0.7916666666666666,1.0,bootstrap
+improved__gpt,primary,grandparent,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,grandparent,22,f1,0.9565217391304348,0.8837209302325582,1.0,bootstrap
+improved__gpt,primary,medicare,23,precision,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,medicare,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,medicare,23,f1,1.0,1.0,1.0,bootstrap
+improved__gpt,primary,investment,23,precision,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,investment,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,investment,23,f1,1.0,1.0,1.0,bootstrap
+improved__gpt,primary,romance,20,precision,1.0,0.7940927857921772,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,romance,20,recall,0.8,0.6111111111111112,0.9545454545454546,bootstrap
+improved__gpt,primary,romance,20,f1,0.888888888888889,0.7586206896551725,0.9767441860465117,bootstrap
+improved__gpt,primary,delivery,22,precision,0.9428571428571427,0.8297872340425532,1.0,bootstrap
+improved__gpt,primary,delivery,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__gpt,primary,delivery,22,f1,0.9705882352941176,0.9069767441860465,1.0,bootstrap
+improved__gpt,primary,government_impostor,29,precision,0.9213483146067416,0.8222023809523811,1.0,bootstrap
+improved__gpt,primary,government_impostor,29,recall,0.9425287356321839,0.8541666666666665,1.0,bootstrap
+improved__gpt,primary,government_impostor,29,f1,0.9318181818181818,0.8571428571428571,0.9846153846153847,bootstrap
+improved__gpt,primary,other,22,precision,0.6190476190476191,0.46508631023735314,0.7777777777777777,bootstrap
+improved__gpt,primary,other,22,recall,0.9848484848484849,0.9487179487179488,1.0,bootstrap
+improved__gpt,primary,other,22,f1,0.760233918128655,0.630431488801054,0.8695877449876098,bootstrap
+improved__gpt,primary,MACRO,198,macro_f1,0.9328344521155549,0.9020012980616962,0.957769941978298,bootstrap
+improved__gpt,strict,bank_impostor,20,precision,0.9230769230769231,0.8028046184081232,1.0,bootstrap
+improved__gpt,strict,bank_impostor,20,recall,1.0,0.8315665290169146,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,bank_impostor,20,f1,0.9600000000000001,0.890617439516129,1.0,bootstrap
+improved__gpt,strict,tech_support,17,precision,0.9444444444444444,0.8125,1.0,bootstrap
+improved__gpt,strict,tech_support,17,recall,1.0,0.8049356770309067,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,tech_support,17,f1,0.9714285714285714,0.896551724137931,1.0,bootstrap
+improved__gpt,strict,grandparent,22,precision,0.9565217391304348,0.85,1.0,bootstrap
+improved__gpt,strict,grandparent,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,grandparent,22,f1,0.9777777777777777,0.9189189189189189,1.0,bootstrap
+improved__gpt,strict,medicare,23,precision,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,medicare,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,medicare,23,f1,1.0,1.0,1.0,bootstrap
+improved__gpt,strict,investment,23,precision,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,investment,23,recall,1.0,0.8518148710847756,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,investment,23,f1,1.0,1.0,1.0,bootstrap
+improved__gpt,strict,romance,20,precision,1.0,0.7940927857921772,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,romance,20,recall,0.8,0.6111111111111112,0.9545454545454546,bootstrap
+improved__gpt,strict,romance,20,f1,0.888888888888889,0.7586206896551725,0.9767441860465117,bootstrap
+improved__gpt,strict,delivery,22,precision,0.9565217391304348,0.8518055555555556,1.0,bootstrap
+improved__gpt,strict,delivery,22,recall,1.0,0.8456274871844254,1.0,exact (Clopper-Pearson)
+improved__gpt,strict,delivery,22,f1,0.9777777777777777,0.919972972972973,1.0,bootstrap
+improved__gpt,strict,government_impostor,29,precision,0.9879518072289157,0.9578835386338186,1.0,bootstrap
+improved__gpt,strict,government_impostor,29,recall,0.9425287356321839,0.8541666666666665,1.0,bootstrap
+improved__gpt,strict,government_impostor,29,f1,0.9647058823529412,0.9133772680588839,1.0,bootstrap
+improved__gpt,strict,other,22,precision,0.8441558441558442,0.6860006119951041,0.9642962184873949,bootstrap
+improved__gpt,strict,other,22,recall,0.9848484848484849,0.9487179487179488,1.0,bootstrap
+improved__gpt,strict,other,22,f1,0.9090909090909092,0.8076863354037267,0.9795918367346939,bootstrap
+improved__gpt,strict,MACRO,198,macro_f1,0.9610744230352073,0.9325671131963517,0.9836494533338864,bootstrap
